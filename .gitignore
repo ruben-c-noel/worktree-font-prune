@@ -1,0 +1,7 @@
+*.log
+.DS_Store
+*.tmp
+*.orig
+.env
+build/
+node_modules/
