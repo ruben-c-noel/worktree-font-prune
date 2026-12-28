@@ -1,0 +1,1 @@
+Reads a file path listing git worktrees used for font subsetting, prunes stale entries, and prints deterministically sorted TSV status rows.
